@@ -1,0 +1,715 @@
+html {
+    scroll-padding-top: 60px;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pimarycolor: rgb(130, 71, 241)
+}
+
+::selection {
+    background-color: #a684ff;
+    color: white;
+}
+
+/*nav-start*/
+.navbar-nav .nav-link.active {
+    color: var(--pimarycolor);
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+
+.navbar-nav .nav-link.active::after {
+    width: 100%;
+}
+
+.navbar .nav-item a::after {
+    content: "";
+    position: absolute;
+    bottom: 8px;
+    width: 0;
+    left: 0;
+    height: 2px;
+    background-color: var(--pimarycolor);
+    transition: 0.6s all;
+}
+
+.navbar .nav-item a:hover::after {
+    width: 100%;
+
+}
+
+.navbar .nav-item a:hover {
+    color: #852CFE
+}
+
+/*nav- end*/
+
+/*home-start*/
+
+.hero-section {
+    margin-top: 70px;
+    min-height: 100vh;
+    background-image: linear-gradient(to right, #4d179acc, #59168bcc), url('../images/hero-bg-img.png');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.max-width-550 {
+    max-width: 550px;
+}
+
+.hero-section .dreamHome-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+
+}
+
+.hero-section .form-btn {
+    background-color: rgb(148, 20, 250);
+}
+
+.location-input {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path fill="gray" d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 10px;
+    background-size: 16px;
+    padding-left: 35px;
+}
+
+.dreamHome-form .form-select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: none;
+
+}
+
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #911cff;
+    box-shadow: none;
+}
+
+.input-wrapper:focus-within {
+    border: 2px solid #9b6dff;
+    border-radius: 10px;
+    padding: 3px;
+    background-color: #fff;
+}
+
+
+
+.dreamHome-form {
+
+    max-width: 1000px;
+}
+
+.btn-purple-search {
+    background-color: rgb(122, 67, 150);
+    border-radius: 12px;
+    border: none;
+    transition: 0.45s all;
+}
+
+.btn.btn-purple-search:hover {
+    background-color: rgb(138, 43, 226);
+}
+
+/*properties-start*/
+
+.properties-section {
+    min-height: 100vh;
+    background-color: rgb(249, 250, 251);
+}
+
+.properties-section .properties-title .Premium-style,
+.services-section .services-title .offers-style {
+
+    border: 2px solid rgb(221, 214, 255);
+    background-color: rgb(249, 245, 255);
+    color: rgb(132, 42, 234);
+    font-weight: 600;
+}
+
+
+
+
+.lineArounds-wrapper::before,
+.lineArounds-wrapper::after {
+    content: "";
+    height: 1.6px;
+    width: 60px;
+
+}
+
+#properties .lineArounds-wrapper::before {
+    background: linear-gradient(to right, transparent, var(--pimarycolor));
+}
+
+#properties .lineArounds-wrapper::after {
+    background: linear-gradient(to left, transparent, var(--pimarycolor));
+}
+
+
+
+
+.max-width-650 {
+    max-width: 650px;
+}
+
+.gradient-text {
+
+    background: linear-gradient(to right, rgb(128, 34, 254)50%, rgb(250, 152, 0));
+
+    background-clip: text;
+    color: transparent;
+}
+
+.card-img-custom {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.btn.appointment-btn {
+    background-color: rgb(237, 233, 254);
+    color: var(--pimarycolor);
+    border-radius: 10px;
+    transition: 0.3s all;
+}
+
+.btn.appointment-btn:hover {
+    background-color: rgb(221, 214, 255);
+}
+
+.unit-cost h3 {
+    color: var(--pimarycolor);
+    font-weight: 700;
+}
+
+.properties-section .btn.properties-btn {
+    background-color: rgb(129, 34, 254);
+    transition: 0.3s all;
+}
+
+.properties-section .btn.properties-btn:hover {
+    background-color: #7F00DC;
+}
+
+.properties-section .image-holder {
+    cursor: pointer;
+}
+
+.properties-section .image-holder .feature-badge {
+    border: 1px solid transparent;
+    background-color: rgb(127, 34, 254);
+    font-weight: 500;
+
+}
+
+.properties-section .image-holder .newlistening-badge {
+    border: 1px solid transparent;
+    background-color: rgb(0, 166, 62);
+    font-weight: 500;
+
+}
+
+.properties-section .image-holder .pricedrop-badge {
+    border: 1px solid transparent;
+    background-color: #e17100;
+    font-weight: 500;
+
+}
+
+.properties-section .image-holder img {
+    transition: 0.3s all;
+}
+
+.properties-section .image-holder .favorite-bage {
+    background-color: rgb(232, 233, 234);
+    color: #4a5565;
+    transition: 0.2s all;
+}
+
+.properties-section .image-holder .favorite-bage:hover {
+    color: #FB2C36;
+}
+
+.properties-section .image-holder:hover img {
+    transform: scale(1.1);
+}
+
+.properties-section .image-holder .photos-badge {
+    border: 1px solid transparent;
+    background-color: rgb(0, 0, 0, 0.5);
+    font-weight: 500;
+
+}
+
+
+/*testmonials*/
+
+.testimonials-section {
+
+    background-color: var(--pimarycolor);
+}
+
+.testimonials-title p {
+    color: rgb(202, 202, 253);
+}
+
+.testimonials-section .testimonials-title .stories-style {
+    border: 2px solid rgb(202, 202, 253);
+    background-color: rgb(250, 245, 255);
+    color: rgb(112, 37, 234);
+    font-weight: 600;
+}
+
+#testimonials .lineArounds-wrapper::before {
+    background: linear-gradient(to right, transparent, #FFB000);
+}
+
+#testimonials .lineArounds-wrapper::after {
+    background: linear-gradient(to right, #FFB000, #E040FB 40%, transparent);
+}
+
+.fa-solid.fa-star {
+    color: rgb(255, 185, 0);
+}
+
+.carousel-indicators [data-bs-target] {
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+}
+
+.carousel-item-padding {
+    padding: 0px 15px;
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+    padding: 0px 5px;
+    width: auto;
+}
+
+
+
+
+
+.arrow-wrapper {
+    padding: 5px;
+    background-color: rgb(255, 255, 255, 0.5);
+
+}
+
+
+#Services .lineArounds-wrapper::before {
+    background: linear-gradient(to right, transparent, var(--pimarycolor));
+}
+
+#Services .lineArounds-wrapper::after {
+    background: linear-gradient(to left, transparent, var(--pimarycolor));
+}
+
+#services .badge-service1,
+#services .badge-service3,
+#services .badge-service5 {
+
+    position: absolute;
+    bottom: -10px;
+    left: -10px;
+}
+
+#services .badge-service2,
+#services .badge-service4 {
+    position: absolute;
+    right: 0;
+    bottom: -20px;
+
+}
+
+
+
+.btn.selling-btn-style {
+    background-color: #00a63e;
+    border-radius: 8px;
+    color: white;
+    transition: 0.4s all;
+}
+
+.selling-btn-style:hover {
+    background-color: #008236;
+}
+
+.selling-advantage-box {
+
+    background-color: #dbfce7;
+    color: #00a63e;
+}
+
+
+/*testmonials*/
+
+.faq-section {
+    background-color: rgb(249, 250, 251);
+}
+
+.faq-section .faq-title .help-center-style {
+    border: 2px solid rgb(202, 202, 253);
+    background-color: rgb(250, 245, 255);
+    color: rgb(112, 37, 234);
+    font-weight: 600;
+}
+
+#faq .lineArounds-wrapper::before {
+    background: linear-gradient(to right, transparent, var(--pimarycolor));
+}
+
+#faq .lineArounds-wrapper::after {
+    background: linear-gradient(to right, var(--pimarycolor), transparent);
+}
+
+.title-color {
+    color: rgb(128, 13, 239);
+}
+
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-button:not(.collapse) {
+    background-color: transparent;
+    color: black;
+}
+
+.accordion-button:hover {
+    background-color: #F9FAFB;
+}
+
+.accordion-item {
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/************************/
+
+
+.contact-section .contact-title .contact-us-style {
+    border: 2px solid rgb(202, 202, 253);
+    background-color: rgb(250, 245, 255);
+    color: rgb(112, 37, 234);
+    font-weight: 600;
+}
+
+#contact .lineArounds-wrapper::before {
+    background: linear-gradient(to right, transparent, var(--pimarycolor));
+}
+
+#contact .lineArounds-wrapper::after {
+    background: linear-gradient(to right, var(--pimarycolor), transparent);
+}
+
+#contact .icon-wrapper {
+    background-color: rgb(158, 72, 254);
+}
+
+#contact .address-wrapper {
+    color: #7f22fe
+}
+
+#contact .phone-wrapper {
+    color: #9810fa;
+}
+
+#contact .email-wrapper {
+    color: #e60076;
+}
+
+#contact .time-wrapper {
+    color: #4f39f6;
+}
+
+.call-color {
+    color: #7f22fe;
+}
+
+.callBox-color {
+    background-color: rgb(158, 72, 254);
+}
+
+
+.emailBox-color {
+    background-color: var(--pimarycolor);
+}
+
+.email-color {
+    color: var(--pimarycolor);
+}
+
+.visitBox-color {
+    background: linear-gradient(-45deg, #f89147, #e556da);
+}
+
+.visit-color {
+    color: rgb(230, 0, 118);
+}
+
+.chatBox-color {
+    background-color: rgb(89, 80, 253);
+}
+
+.chat-color {
+    color: rgb(79, 83, 247);
+}
+
+
+#contact .inner {
+    transition: 0.5s 0.1s all;
+}
+
+#contact .inner.call:hover {
+    border-color: #C4B4FF !important;
+    transform: translateY(-10px);
+}
+
+#contact .inner.call a:hover {
+    color: #7008E7;
+}
+
+#contact .inner.email:hover {
+    border-color: #DAB2FF !important;
+    transform: translateY(-10px);
+}
+
+#contact .inner.email a:hover {
+    color: #8200DB;
+}
+
+
+#contact .inner.visit:hover {
+    border-color: #F4A8FF !important;
+    transform: translateY(-10px);
+}
+
+#contact .inner.chat:hover {
+    border-color: #A3B3FF !important;
+    transform: translateY(-10px);
+}
+
+#contact .inner.chat a:hover,
+#contact .inner.chat i:hover {
+    color: #503BDA;
+}
+
+#contact .contact-info {
+    background-color: rgb(246, 247, 249);
+}
+
+.max-width-200 {
+    max-width: 200px;
+}
+
+.max-width-500 {
+    max-width: 500px;
+}
+
+
+textarea {
+    resize: none;
+}
+
+.form-check {
+    background-color: rgb(245, 243, 255);
+}
+
+.form-check-input {
+    cursor: pointer;
+}
+
+.form-check-input:focus {
+    border-color: gray;
+    box-shadow: none;
+
+}
+
+.form-check-input:checked {
+    background-color: var(--pimarycolor);
+}
+
+.btn-message {
+    background-color: var(--pimarycolor);
+    transition: 0.3s all;
+}
+
+.btn.btn-message:hover {
+    transform: translateY(-5px);
+    background-color: var(--pimarycolor);
+}
+
+
+footer .container-fluid {
+    background-color: rgb(78, 23, 153);
+}
+
+footer a {
+    width: 35px;
+}
+
+
+
+
+.footer {
+    background: linear-gradient(135deg, #6a11cb, #8e2de2);
+}
+
+.footer p,
+.extra-info-box {
+    color: #c4b4ff;
+}
+
+.social a {
+    width: 35px;
+    height: 35px;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: white;
+    transition: 0.3s;
+}
+
+footer .social a:hover {
+    background: var(--pimarycolor);
+    color: white;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+
+
+
+
+
+.nav-pills .nav-link {
+    border-radius: 0;
+    color: gray;
+    transition: 0.4s all;
+}
+
+
+
+.nav-pills .nav-link.active {
+    background-color: #f5f3ff;
+    border-bottom: 2px solid var(--pimarycolor);
+    color: #7f22fe;
+}
+
+.advantge-buying-box,
+.advantge-renting-box {
+    color: #7f22fe;
+    background-color: #f5f3ff;
+}
+
+.buying-btn-style,
+.renting-btn-style {
+    color: white;
+    background-color: #7f22fe;
+    border-radius: 8px;
+    transition: 0.4s all;
+}
+
+.advantge-investing-box {
+    background-color: #fef9c2;
+    color: #d08700;
+}
+
+.investing-btn-style {
+    background-color:
+        #d08700;
+    color: white;
+}
+
+.investing-btn-style:hover {
+    background-color: #A65F00;
+    color: white;
+}
+
+
+
+.buying-btn-style:hover,
+.renting-btn-style:hover {
+    background-color: #7008E7;
+    color: white;
+
+}
+
+
+
+
+.advantge-commercial-box {
+    background-color: #e0e7ff;
+    color: #4f39f6;
+}
+
+.commercial-btn-style {
+    background-color:
+        #4f39f6;
+    color: white;
+}
+
+.commercial-btn-style:hover {
+    background-color: #432DD7;
+    color: white;
+}
+
+
+.badge-service5 h6 {
+    color: #4f39f6;
+}
+
+.badge-service4 h6 {
+    color: #A65F00;
+}
+
+.badge-service3 h6 {
+    color: #9810fa;
+}
+
+.badge-service2 h6 {
+    color: #00a63e;
+}
+
+.extra-info-box {
+    background-color: var(--pimarycolor);
+    color: white;
+    transition: 0.3s all;
+}
+
+
+
+.extra-info-box .social a:hover {
+    background: #B25DFC;
+    transform: translateY(-2px);
+}

@@ -1,0 +1,13 @@
+@media (max-width: 576px) {
+    .form-box p {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 991px) {
+
+    nav .nav-link::after {
+        display: none;
+    }
+}
